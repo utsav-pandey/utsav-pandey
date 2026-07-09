@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" alt="Utsav Pandey Banner" width="100%" />
+</p>
 <h1 align="center">Hi 👋, I'm Utsav Pandey</h1>
 
 <h3 align="center">
