@@ -41,7 +41,7 @@ I enjoy understanding Artificial Intelligence by combining **mathematics, theore
 ---
 ## 📚 Featured Repositories
 
-[![Mathematical Foundations](https://img.shields.io/badge/📐-Mathematical_Foundations-blue?style=for-the-badge)](https://github.com/utsav-pandey/mathematical-foundations)
+[![Mathematical Foundations](https://img.shields.io/badge/📐-Mathematical_Foundations-blue?style=for-the-badge)](https://github.com/utsav-pandey/gate-da-mathematics)
 
 [![Machine Learning](https://img.shields.io/badge/🤖-ML_From_First_Principles-green?style=for-the-badge)](https://github.com/utsav-pandey/ml-from-first-principles)
 
