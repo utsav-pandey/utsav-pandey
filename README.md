@@ -28,7 +28,7 @@ I enjoy understanding Artificial Intelligence by combining **mathematics, theore
 
 ---
 
-# 🌱 Currently Learning
+# 🌱 Currently Focus
 
 - 🤖 Artificial Intelligence
 - 📊 Machine Learning
@@ -39,7 +39,21 @@ I enjoy understanding Artificial Intelligence by combining **mathematics, theore
 - 💻 Data Structures & Algorithms
 
 ---
+## 📚 Featured Repositories
 
+[![Mathematical Foundations](https://img.shields.io/badge/📐-Mathematical_Foundations-blue?style=for-the-badge)](https://github.com/utsav-pandey/mathematical-foundations)
+
+[![Machine Learning](https://img.shields.io/badge/🤖-ML_From_First_Principles-green?style=for-the-badge)](https://github.com/utsav-pandey/ml-from-first-principles)
+
+[![Deep Learning](https://img.shields.io/badge/🧠-Deep_Learning-purple?style=for-the-badge)](https://github.com/utsav-pandey/deep-learning-from-first-principles)
+
+[![Generative AI](https://img.shields.io/badge/✨-Generative_AI-orange?style=for-the-badge)](https://github.com/utsav-pandey/generative-ai-from-first-principles)
+
+[![Artificial Intelligence](https://img.shields.io/badge/🤖-Artificial_Intelligence-red?style=for-the-badge)](https://github.com/utsav-pandey/artificial-intelligence-from-first-principles)
+
+[![DSA](https://img.shields.io/badge/💻-Data_Structures_&_Algorithms-yellow?style=for-the-badge)](https://github.com/utsav-pandey/data-structures-and-algorithms)
+
+---
 # 🛠 Languages & Tools
 
 <p align="center">
