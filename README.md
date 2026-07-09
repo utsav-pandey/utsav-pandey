@@ -10,7 +10,7 @@ Building Artificial Intelligence from <b>First Principles</b> through Mathematic
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=utsav-pandey&label=Profile%20Views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -180,7 +180,7 @@ Research
 
 <img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=utsav-pandey&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -190,7 +190,7 @@ Research
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=utsav-pandey&theme=tokyonight"/>
 
 </p>
 
@@ -200,7 +200,7 @@ Research
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=utsav-pandey&theme=tokyo-night"/>
 
 </p>
 
