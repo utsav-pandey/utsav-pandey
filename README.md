@@ -18,10 +18,10 @@ Building Artificial Intelligence from <b>First Principles</b> through Mathematic
 # 👨‍💻 About Me
 
 - 🎓 B.Tech Computer Science & Engineering Student
-- 🤖 Passionate about Artificial Intelligence and Machine Learning
-- 🧠 Interested in Deep Learning and Generative AI
-- 📐 Strong interest in Mathematical Foundations of AI
-- 🔬 Aspiring AI Researcher
+- 🤖 Artificial Intelligence & Machine Learning
+- 🧠 Deep Learning & Generative AI
+- 📐 Mathematical Foundations of AI
+- 🔬 AI Research and Open-Source Development
 - 💻 Building educational GitHub repositories from first principles
 
 I enjoy understanding Artificial Intelligence by combining **mathematics, theoretical foundations, handwritten derivations, and practical implementations**.
