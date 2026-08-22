@@ -191,26 +191,6 @@ Research
 
 ---
 
-# 📈 GitHub Statistics
-
-<p align="center">
-  <img src="https://vercel.app" alt="Utsav's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://nice-readme.vercel.app/api/top-langs?username=utsav-pandey&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://vercel.app" alt="GitHub Streak" />
-</p>
-
-
----
 
 # 📊 Contribution Graph
 
