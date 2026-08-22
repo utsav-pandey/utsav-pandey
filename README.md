@@ -194,11 +194,11 @@ Research
 # 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=utsav-pandey&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=utsav-pandey&show_icons=true&theme=tokyonight" alt="Utsav's GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=utsav-pandey&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=utsav-pandey&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
@@ -206,9 +206,7 @@ Research
 # 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=utsav-pandey&theme=tokyonight"/>
-
+  <img src="https://streak-stats.demolab.com?user=utsav-pandey&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
